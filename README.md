@@ -1,7 +1,5 @@
 # Thailand Provincial Tourism Analytics (2024–2025): More Tourists Came. Revenue Still Fell.
 
-[![View Live Dashboard]([https://img.shields.io/badge/Tableau%20Public-View%20Interactive%20Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://public.tableau.com/views/ThailandProvincialTourismIntelligence/Dashboard1-ExecutiveScorecard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))]
-
 An interactive three-dashboard Tableau case study investigating Thailand's 2024–2025 **volume-versus-value paradox**—where total visitor records rose **+1.40%** while total tourism revenue fell **-0.68%**. Built to support the Tourism Authority of Thailand's (TAT) **2027 Value Over Volume** strategy, the suite moves from a national baseline down to six Andaman Coast provinces to show how weather, visitor mix, and local seasonality shape provincial revenue.
 
 ---
@@ -30,17 +28,17 @@ Tracking arrivals alone hides revenue erosion when high-spending hubs slow down.
 ### 1. Executive Scorecard (National & Regional Baseline)
 Tracks headline KPIs (**712.06M** total visits, **฿5,829B** revenue, **60.60%** average occupancy, **฿8,186** spend/visitor), year-over-year provincial rankings, and Thai vs. foreign revenue and visitor shares.
 
-![Dashboard 1 - Executive Scorecard](./images/dashboard-1-scorecard.png)
+![Dashboard 1 - Executive Scorecard](./images/Dashboard1_Executive_Scorecard.png)
 
 ### 2. Seasonality & Climate Analysis
 Places monthly spatial rainfall (mm) directly beneath monthly Thai vs. foreign demand and 2024 vs. 2025 performance curves for any selected province.
 
-![Dashboard 2 - Seasonality and Climate Analysis](./images/dashboard-2-climate.png)
+![Dashboard 2 - Seasonality and Climate Analysis](./images/Dashboard2_Seasonality_and_Climate_Analysis.png)
 
 ### 3. Provincial Seasonality Comparison
 Benchmarks monthly visitors, revenue, and occupancy rates across selected neighboring provinces side by side to distinguish coast-wide seasonal trends from province-specific dips.
 
-![Dashboard 3 - Provincial Seasonality Comparison](./images/dashboard-3-comparison.png)
+![Dashboard 3 - Provincial Seasonality Comparison](./images/Dashboard3_Provincial_Seasonality_Comparison.png)
 
 ---
 

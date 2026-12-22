@@ -218,6 +218,10 @@ The analysis uses descriptive and comparative methods. Climate relationships are
 
 Potential future improvements include incorporating length-of-stay data, tourist expenditure categories, festival calendars, and additional years of observations to investigate tourism value and seasonal demand in greater depth.
 
+### Understanding the Limits of Tourism Value
+
+Tourism value is multidimensional and can vary depending on each province's economic structure, priorities, and local context. While this project examines tourism performance through visitor records, revenue, occupancy, and seasonal patterns, these indicators do not capture the full picture. Other dimensions such as visitor spending behavior, local economic benefits, employment, environmental impact, and destination sustainability are not covered by the available dataset. Therefore, the findings should be interpreted as an analysis of tourism performance based on available indicators, rather than a comprehensive measurement of tourism value.
+
 ## 10. Tools & Technologies
 
 - **Tableau Desktop:** Interactive dashboard development, calculated indicators, filters, and data visualization.
